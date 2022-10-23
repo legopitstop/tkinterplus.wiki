@@ -1,3 +1,3 @@
 # Table of Contents
-## General
+**General**
 - [Home](./home)
