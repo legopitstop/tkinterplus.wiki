@@ -1,3 +1,5 @@
+Construct an Accordion widget with the parent MASTER.
+
 Example code:
 ```py
 widget = tkinterplus.Accordion(master=root_tk, text="Accordion")
