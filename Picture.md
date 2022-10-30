@@ -1,3 +1,5 @@
+Construct a picture widget with the parent MASTER.
+
 Example code:
 ```py
 img = PIL.Image.open("/path/to/image.png")
