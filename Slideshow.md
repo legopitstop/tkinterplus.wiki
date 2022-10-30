@@ -1,3 +1,5 @@
+Construct a slideshow widget with the parent MASTER.
+
 Example code:
 ```py
 images = [
