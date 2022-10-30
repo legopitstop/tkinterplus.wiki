@@ -1,3 +1,5 @@
+Construct a formattext widget with the parent MASTER.
+
 Example code:
 ```py
 var = tkinterplus.FormatVar()
