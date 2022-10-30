@@ -1,3 +1,5 @@
+Construct a footer widget with the parent MASTER.
+
 Example code:
 ```py
 widget = tkinterplus.Footer(master=root_tk, text="Accordion")
