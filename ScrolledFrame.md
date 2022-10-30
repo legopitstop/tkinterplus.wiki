@@ -1,3 +1,5 @@
+Construct a scrolledframe widget with the parent MASTER.
+
 Example code:
 ```py
 widget = tkinterplus.ScrolledFrame(master=root_tk)
