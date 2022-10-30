@@ -1,3 +1,5 @@
+Construct a context menu widget with the parent MASTER.
+
 Example code:
 ```py
 widget = tkinterplus.ContextMenu(master=root_tk)
