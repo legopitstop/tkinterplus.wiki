@@ -1,3 +1,5 @@
+Construct an audio widget with the parent MASTER.
+
 Example code:
 ```py
 widget = tkinterplus.Audio(master=root_tk)
