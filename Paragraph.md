@@ -1,3 +1,5 @@
+Construct a paragraph widget with the parent MASTER.
+
 Example code:
 ```py
 widget = tkinterplus.Paragraph(master=root_tk)
