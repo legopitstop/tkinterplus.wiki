@@ -1,3 +1,5 @@
+Construct a form widget with the parent MASTER.
+
 Example code:
 ```py
 widget = tkinterplus.Form(master=root_tk)
