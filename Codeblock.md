@@ -1,3 +1,5 @@
+Construct a codeblock widget with the parent MASTER.
+
 Example code:
 ```py
 widget = tkinterplus.CodeBlock(master=root_tk)
