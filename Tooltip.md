@@ -1,3 +1,5 @@
+Construct a tooltip widget with the parent MASTER.
+
 Example code:
 ```py
 lbl = Label(text="Hover me!")
