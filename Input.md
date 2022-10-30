@@ -1,3 +1,5 @@
+Construct an input widget with the parent MASTER.
+
 Example code:
 ```py
 widget = tkinterplus.Input(master=root_tk, type=Input.FILE)
